@@ -30,6 +30,10 @@ Comunicação com o servidor 4: 1548763 - 1552996 (4233 ticks)
 
 ![Captura de tela de 2024-06-25 11-32-21](https://github.com/EsterGP/PSO/assets/5427279/32aa9ffc-285e-4afb-9eac-bee2c470c021)
 
+População: 150
+Iterações: 500
+Tempo de execução: 67411184 ticks ou 674,11184 ms
+
 Comunicação com o servidor 1: 1530879 - 1535068 (4189 ticks)
 
 Comunicação com o servidor 2: 1536596 - 1540799 (4203 ticks)
