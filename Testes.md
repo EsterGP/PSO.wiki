@@ -30,5 +30,16 @@ Comunicação com o servidor 4: 1548763 - 1552996 (4233 ticks)
 
 ![Captura de tela de 2024-06-25 11-32-21](https://github.com/EsterGP/PSO/assets/5427279/32aa9ffc-285e-4afb-9eac-bee2c470c021)
 
+Comunicação com o servidor 1: 1530879 - 1535068 (4189 ticks)
+
+Comunicação com o servidor 2: 1536596 - 1540799 (4203 ticks)
+
+Comunicação com o servidor 3: 1542325 - 1546938 (4613 ticks)
+
+Comunicação com o servidor 4: 1548466 - 1552699 (4233 ticks)
+
+![Captura de tela de 2024-06-25 11-42-43](https://github.com/EsterGP/PSO/assets/5427279/f96f29f9-ef38-4b2b-b8a5-82b4d24754e0)
+
 ## Elementos Processadores: 8
+
 
