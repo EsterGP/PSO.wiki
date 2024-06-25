@@ -34,10 +34,17 @@ População: 150
 Iterações: 500
 Tempo de execução: 67411184 ticks ou 674,11184 ms
 
+Comunicação com o servidor 1: 1530879 - 1535068 (4189 ticks)
+
+Comunicação com o servidor 2: 1536596 - 1540799 (4203 ticks)
+
+Comunicação com o servidor 3: 1542325 - 1546938 (4613 ticks)
+
+Comunicação com o servidor 4: 1548466 - 1552699 (4233 ticks)
+
 População: 150
 Iterações: 1000
 Tempo de execução: 133174134 ticks ou 1331,74134 ms
-
 
 Comunicação com o servidor 1: 1530879 - 1535068 (4189 ticks)
 
