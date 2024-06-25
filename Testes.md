@@ -42,6 +42,7 @@ Comunicação com o servidor 3: 1542325 - 1546938 (4613 ticks)
 
 Comunicação com o servidor 4: 1548466 - 1552699 (4233 ticks)
 
+
 População: 150
 Iterações: 1000
 Tempo de execução: 133174134 ticks ou 1331,74134 ms
