@@ -16,9 +16,9 @@ Iterações: 2000
 Gbest na iteração: 496
 Tempo de execução: 222842201 ticks ou 2228,42201 ms
 
-## Elementos Processadores: 2
+## Elementos Processadores: 3
 
-## Elementos Processadores: 4
+## Elementos Processadores: 5
 
 Comunicação com o servidor 1: 1531176 - 1535365 (4189 ticks)
 
@@ -40,6 +40,10 @@ Comunicação com o servidor 4: 1548466 - 1552699 (4233 ticks)
 
 ![Captura de tela de 2024-06-25 11-42-43](https://github.com/EsterGP/PSO/assets/5427279/f96f29f9-ef38-4b2b-b8a5-82b4d24754e0)
 
-## Elementos Processadores: 8
+## Elementos Processadores: 7
+
+## Elementos Processadores: 9
+
+## Elementos Processadores: 11
 
 
