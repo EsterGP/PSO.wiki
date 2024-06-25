@@ -21,8 +21,11 @@ Tempo de execução: 222842201 ticks ou 2228,42201 ms
 ## Elementos Processadores: 4
 
 Comunicação com o servidor 1: 1531176 - 1535365 (4189 ticks)
+
 Comunicação com o servidor 2: 1536893 - 1541096 (4203 ticks)
+
 Comunicação com o servidor 3: 1542622 - 1547235 (4613 ticks)
+
 Comunicação com o servidor 4: 1548763 - 1552996 (4233 ticks)
 
 ![Captura de tela de 2024-06-25 11-32-21](https://github.com/EsterGP/PSO/assets/5427279/32aa9ffc-285e-4afb-9eac-bee2c470c021)
