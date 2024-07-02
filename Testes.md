@@ -16,6 +16,14 @@ Iterações: 2000
 Gbest na iteração: 496
 Tempo de execução: 222842201 ticks ou 2228,42201 ms
 
+## Elementos Processadores: 2
+
+População: 150
+Iterações: 500
+Tempo de execução: 66985061 ticks ou 669,85061 ms
+
+Comunicação com o servidor 1: 1515442 - 1519631 (4189 ticks)
+
 ## Elementos Processadores: 3
 
 População: 150
