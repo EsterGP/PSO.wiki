@@ -77,6 +77,24 @@ Comunicação com o servidor 4: 1548466 - 1552699 (4233 ticks)
 
 ## Elementos Processadores: 7
 
+População: 150
+Iterações: 500
+Tempo de execução: 133196878 ticks ou 1331,96878 ms
+
+Comunicação com o servidor 1: 1543441 - 1547630 (4189 ticks)
+
+Comunicação com o servidor 2: 1549159 - 1553362 (4203 ticks)
+
+Comunicação com o servidor 3: 1559710 - 1555097 (4613 ticks)
+
+Comunicação com o servidor 4: 1565471 - 1561238 (4233 ticks)
+
+Comunicação com o servidor 5: 1571247 - 1566999 (4248 ticks)
+
+Comunicação com o servidor 6: 1577432 - 1573169 (4263 ticks)
+
+![Captura de tela de 2024-07-02 12-25-37](https://github.com/EsterGP/PSO/assets/5427279/4cc2fc8a-fd89-4581-814a-ffa50f224785)
+
 ## Elementos Processadores: 9
 
 ## Elementos Processadores: 11
